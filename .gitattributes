@@ -1,0 +1,8 @@
+# Mark binary assets so Git does not alter line endings
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.pdf binary
